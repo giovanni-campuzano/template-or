@@ -1,0 +1,6 @@
+# Runtime dependencies required to run algorithms in this template.
+# Note: `gurobipy` typically requires a local Gurobi installation and license.
+pytest>=7.0
+numpy>=1.24
+# Gurobi Python bindings; may require a platform-specific installer and license.
+gurobipy
