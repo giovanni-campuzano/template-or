@@ -15,3 +15,9 @@ def read_instance(name: str) -> Instance:
             setattr(instance, key, value)
 
     return instance
+
+def save_solution(solution: Solution, filename: str):
+    """
+    Save the given solution to a file
+    """
+    pass
